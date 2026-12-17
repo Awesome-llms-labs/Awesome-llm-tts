@@ -1096,5 +1096,17 @@
     "verified": true,
     "unverified_reason": null,
     "free_trial": "Free account: 20 conversions (no commercial use, limited script sizes)"
+  },
+  {
+    "name": "Magic Hour",
+    "category": "commercial-apis",
+    "description": "Hosted AI voice generation and voice cloning REST API (with official TypeScript, Python, Go, and Rust SDKs) inside Magic Hour's browser-based video, image, and audio creation platform, billed via account credits.",
+    "homepage": "https://docs.magichour.ai/api-reference/audio-projects/ai-voice-generator",
+    "repo": null,
+    "official_site": "https://magichour.ai/products/ai-voice-generator",
+    "license": "proprietary",
+    "stars": null,
+    "verified": true,
+    "unverified_reason": null
   }
 ]
