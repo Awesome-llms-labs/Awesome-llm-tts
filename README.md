@@ -2,19 +2,19 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-90-blue)](data/tts.json)
+[![Entries](https://img.shields.io/badge/entries-91-blue)](data/tts.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated list of **LLM-era text-to-speech** (speech synthesis): open neural TTS models, streaming/real-time engines, commercial TTS APIs, training toolkits, voice conversion, evaluation benchmarks, and TTS datasets.
 
 > **Scope:** text-to-speech only. ASR/speech-to-text lives in the sibling [Awesome-llm-asr](https://github.com/Awesome-llms-labs/Awesome-llm-asr). Music generation and general audio generation are separate subdomains.
-> **Honesty policy:** every entry was verified on an official source (project repo, LICENSE file, or official site) as of 2026-10-01 (faster_tts added and verified on 2026-10-30) — **90/90 verified**. Proprietary APIs and models are explicitly labeled and never presented as open source. Non-commercial and research-only licenses (CC-BY-NC-*, custom research agreements) are flagged with their exact terms in the entry itself — never softened. Machine-readable data lives in [`data/tts.json`](data/tts.json).
+> **Honesty policy:** every entry was verified on an official source (project repo, LICENSE file, or official site) as of 2026-10-01 (faster_tts added and verified on 2026-10-30) — **91/91 verified**. Proprietary APIs and models are explicitly labeled and never presented as open source. Non-commercial and research-only licenses (CC-BY-NC-*, custom research agreements) are flagged with their exact terms in the entry itself — never softened. Machine-readable data lives in [`data/tts.json`](data/tts.json).
 
 ## Contents
 
 - [Neural TTS Models](#neural-tts-models) — 26 entries
 - [Streaming & Real-Time TTS](#streaming--real-time-tts) — 8 entries
-- [Commercial TTS APIs](#commercial-tts-apis) — 26 entries
+- [Commercial TTS APIs](#commercial-tts-apis) — 27 entries
 - [Toolkits & Frameworks](#toolkits--frameworks) — 10 entries
 - [Voice Conversion](#voice-conversion) — 3 entries
 - [Benchmarks & Evals](#benchmarks--evals) — 6 entries
@@ -69,7 +69,7 @@ Models and engines built for low-latency, streaming synthesis — the stack voic
 - [Moshi](https://github.com/kyutai-labs/moshi) — Kyutai's full-duplex spoken-dialogue foundation model: streaming speech-to-speech with real-time Mimi-coded audio generation. A dialogue engine rather than a pure TTS model, included as the core of Kyutai's real-time voice stack. *(Apache-2.0 · ⭐ 11,166)*
 ## Commercial TTS APIs
 
-Hosted text-to-speech APIs and platforms. All proprietary with usage-based pricing — listed for completeness, never as open source. (26 entries)
+Hosted text-to-speech APIs and platforms. All proprietary with usage-based pricing — listed for completeness, never as open source. (27 entries)
 
 - [ElevenLabs](https://elevenlabs.io/) — AI voice platform with multilingual text-to-speech, voice cloning, and AI dubbing across a library of expressive voices and Eleven v3 / Turbo-class models. *(proprietary)*
 - [OpenAI TTS](https://platform.openai.com/docs/guides/text-to-speech) — OpenAI's text-to-speech API offering tts-1, tts-1-hd, and the steerable gpt-4o-mini-tts model with instructions-based voice control and real-time streaming. *(proprietary)*
@@ -97,6 +97,7 @@ Hosted text-to-speech APIs and platforms. All proprietary with usage-based prici
 - [Dubverse](https://dubverse.ai/blog/6-reasons-why-youtubers-should-create-multilingual-content/) — AI video-dubbing and localization platform with standalone TTS voiceovers (SAY, 500+ voices), voice cloning, and a developer TTS API; team joined Exotel in April 2026 while the product continues independently. *(proprietary)*
 - [Inworld](https://inworld.ai/) — Voice AI platform for games and interactive media: TTS-2/TTS-1.5 character voices with real-time WebSocket streaming and voice cloning, alongside STT and speech-to-speech APIs; acquired voice-agent platform Ultravox in 2026. *(proprietary)*
 - [Narakeet](https://www.narakeet.com) — Script-to-voiceover platform (Video Puppet Ltd, UK): 900 voices in 100 languages with a simple REST TTS API, plus PowerPoint/markdown-to-narrated-video; one-time credit top-ups from $6, credits never expire. *(proprietary)*
+- [Magic Hour](https://docs.magichour.ai/api-reference/audio-projects/ai-voice-generator) — Hosted AI voice generation and voice cloning REST API (with official TypeScript, Python, Go, and Rust SDKs) inside Magic Hour's browser-based video, image, and audio creation platform, billed via account credits. *(proprietary)*
 ## Toolkits & Frameworks
 
 Training and inference toolkits for building TTS systems, from research recipes to production runtimes. (10 entries)
