@@ -1108,5 +1108,17 @@
     "stars": null,
     "verified": true,
     "unverified_reason": null
+  },
+  {
+    "name": "MartLLM",
+    "category": "commercial-apis",
+    "description": "Marketplace API for 42 speech models from Cartesia, ElevenLabs, MiniMax and others, where sellers compete on price and each recording is quoted before it runs; speech sits beside image, video and music models on one key.",
+    "homepage": "https://martllm.com/llm-api-pricing",
+    "repo": null,
+    "official_site": "https://martllm.com",
+    "license": "proprietary",
+    "stars": null,
+    "verified": true,
+    "unverified_reason": null
   }
 ]

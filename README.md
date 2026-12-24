@@ -14,7 +14,7 @@ A curated list of **LLM-era text-to-speech** (speech synthesis): open neural TTS
 
 - [Neural TTS Models](#neural-tts-models) — 26 entries
 - [Streaming & Real-Time TTS](#streaming--real-time-tts) — 8 entries
-- [Commercial TTS APIs](#commercial-tts-apis) — 27 entries
+- [Commercial TTS APIs](#commercial-tts-apis) — 28 entries
 - [Toolkits & Frameworks](#toolkits--frameworks) — 10 entries
 - [Voice Conversion](#voice-conversion) — 3 entries
 - [Benchmarks & Evals](#benchmarks--evals) — 6 entries
@@ -69,7 +69,7 @@ Models and engines built for low-latency, streaming synthesis — the stack voic
 - [Moshi](https://github.com/kyutai-labs/moshi) — Kyutai's full-duplex spoken-dialogue foundation model: streaming speech-to-speech with real-time Mimi-coded audio generation. A dialogue engine rather than a pure TTS model, included as the core of Kyutai's real-time voice stack. *(Apache-2.0 · ⭐ 11,166)*
 ## Commercial TTS APIs
 
-Hosted text-to-speech APIs and platforms. All proprietary with usage-based pricing — listed for completeness, never as open source. (27 entries)
+Hosted text-to-speech APIs and platforms. All proprietary with usage-based pricing — listed for completeness, never as open source. (28 entries)
 
 - [ElevenLabs](https://elevenlabs.io/) — AI voice platform with multilingual text-to-speech, voice cloning, and AI dubbing across a library of expressive voices and Eleven v3 / Turbo-class models. *(proprietary)*
 - [OpenAI TTS](https://platform.openai.com/docs/guides/text-to-speech) — OpenAI's text-to-speech API offering tts-1, tts-1-hd, and the steerable gpt-4o-mini-tts model with instructions-based voice control and real-time streaming. *(proprietary)*
@@ -98,6 +98,7 @@ Hosted text-to-speech APIs and platforms. All proprietary with usage-based prici
 - [Inworld](https://inworld.ai/) — Voice AI platform for games and interactive media: TTS-2/TTS-1.5 character voices with real-time WebSocket streaming and voice cloning, alongside STT and speech-to-speech APIs; acquired voice-agent platform Ultravox in 2026. *(proprietary)*
 - [Narakeet](https://www.narakeet.com) — Script-to-voiceover platform (Video Puppet Ltd, UK): 900 voices in 100 languages with a simple REST TTS API, plus PowerPoint/markdown-to-narrated-video; one-time credit top-ups from $6, credits never expire. *(proprietary)*
 - [Magic Hour](https://docs.magichour.ai/api-reference/audio-projects/ai-voice-generator) — Hosted AI voice generation and voice cloning REST API (with official TypeScript, Python, Go, and Rust SDKs) inside Magic Hour's browser-based video, image, and audio creation platform, billed via account credits. *(proprietary)*
+- [MartLLM](https://martllm.com) — Marketplace API for 42 speech models from Cartesia, ElevenLabs, MiniMax and others, where sellers compete on price and each recording is quoted before it runs; speech sits beside image, video and music models on one key. *(proprietary)*
 ## Toolkits & Frameworks
 
 Training and inference toolkits for building TTS systems, from research recipes to production runtimes. (10 entries)
