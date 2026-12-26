@@ -1108,5 +1108,18 @@
     "stars": null,
     "verified": true,
     "unverified_reason": null
+  },
+  {
+    "name": "60db",
+    "category": "commercial-apis",
+    "description": "TTS API with 500+ voices in 30 languages and voice cloning on 60db's own GPUs and models.",
+    "homepage": "https://docs.60db.ai/features/text-to-speech",
+    "repo": null,
+    "official_site": "https://60db.ai",
+    "license": "proprietary",
+    "stars": null,
+    "verified": true,
+    "unverified_reason": null,
+    "free_trial": "Free: 3,000 credits a month"
   }
 ]
