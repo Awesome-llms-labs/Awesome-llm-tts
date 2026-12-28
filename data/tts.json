@@ -1108,5 +1108,17 @@
     "stars": null,
     "verified": true,
     "unverified_reason": null
+  },
+  {
+    "name": "Ace Data Cloud Fish TTS",
+    "category": "commercial-apis",
+    "description": "Usage-based hosted Fish speech synthesis API with MP3 or WAV output and asynchronous result lookup by task ID.",
+    "homepage": "https://platform.acedata.cloud/documents/fish-tts",
+    "repo": null,
+    "official_site": null,
+    "license": "proprietary",
+    "stars": null,
+    "verified": true,
+    "unverified_reason": null
   }
 ]
